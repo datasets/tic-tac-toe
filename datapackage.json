@@ -80,5 +80,9 @@
             "name": "odc-pddl",
             "title": "Open Data Commons Public Domain Dedication and Licence (PDDL)"
         }
-    ]
+    ],
+    "upkeep": {
+        "mode": "frozen",
+        "snapshot": "2018-05-18"
+    }
 }

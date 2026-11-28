@@ -2,7 +2,9 @@
 
 This dataset contains tic-tac-toe endgame snapshots. 
 First nine attributes are representing nine fields on tic-tac-toe board 
-and tenth is class attribute which contains information if x player won.  
+and tenth is class attribute which contains information if x player won.
+
+This is a frozen snapshot and is no longer updated: the UCI source is a fixed benchmark dataset that does not change.
 
 ## Data
 
