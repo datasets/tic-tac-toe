@@ -1,5 +1,4 @@
 {
-    "title": "Tic Tac Toe Endgame",
     "resources": [
         {
             "mediatype": "text/csv",
@@ -68,6 +67,8 @@
         }
     ],
     "name": "tic-tac-toe-endgame",
+    "title": "Noughts and crosses (tic-tac-toe) endgames",
+    "description": "X, which moves first, wins 626 of the 958 possible end-of-game boards, about two in three, and four in five of those where it holds the centre square. O wins 316 and 16 are draws. The data lists every possible final board in noughts and crosses, square by square, with whether X won; it is a classic test for machine-learning methods that must learn an exact rule.",
     "sources": [
         {
             "path": "https://archive.ics.uci.edu/ml/datasets/Tic-Tac-Toe+Endgame",
@@ -84,5 +85,84 @@
     "upkeep": {
         "mode": "frozen",
         "snapshot": "2018-05-18"
-    }
+    },
+    "views": [
+        {
+            "name": "wins-by-centre",
+            "title": "X wins four in five games that end with it holding the centre",
+            "description": "Share of the possible end-of-game boards that are a win for X, by who holds the centre square at the end.",
+            "resourceName": "tic-tac-toe",
+            "specType": "plot",
+            "spec": {
+                "height": 200,
+                "marginLeft": 110,
+                "x": {
+                    "domain": [
+                        0,
+                        100
+                    ],
+                    "label": "Boards won by X (%)",
+                    "grid": true
+                },
+                "y": {
+                    "label": "Centre square",
+                    "domain": [
+                        "X",
+                        "Empty",
+                        "O"
+                    ]
+                },
+                "marks": [
+                    {
+                        "type": "barX",
+                        "staticData": [
+                            {
+                                "centre": "X",
+                                "pct": 79.9,
+                                "label": "80% (366 of 458)"
+                            },
+                            {
+                                "centre": "Empty",
+                                "pct": 70.0,
+                                "label": "70% (112 of 160)"
+                            },
+                            {
+                                "centre": "O",
+                                "pct": 43.5,
+                                "label": "44% (148 of 340)"
+                            }
+                        ],
+                        "x": "pct",
+                        "y": "centre",
+                        "fill": "#111827"
+                    },
+                    {
+                        "type": "text",
+                        "staticData": [
+                            {
+                                "centre": "X",
+                                "pct": 79.9,
+                                "label": "80% (366 of 458)"
+                            },
+                            {
+                                "centre": "Empty",
+                                "pct": 70.0,
+                                "label": "70% (112 of 160)"
+                            },
+                            {
+                                "centre": "O",
+                                "pct": 43.5,
+                                "label": "44% (148 of 340)"
+                            }
+                        ],
+                        "x": "pct",
+                        "y": "centre",
+                        "text": "label",
+                        "textAnchor": "start",
+                        "dx": 4
+                    }
+                ]
+            }
+        }
+    ]
 }

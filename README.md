@@ -1,8 +1,6 @@
 <a className="gh-badge" href="https://datahub.io/core/tic-tac-toe"><img src="https://badgen.net/badge/icon/View%20on%20datahub.io/orange?icon=https://datahub.io/datahub-cube-badge-icon.svg&label&scale=1.25" alt="badge" /></a>
 
-This dataset contains tic-tac-toe endgame snapshots. 
-First nine attributes are representing nine fields on tic-tac-toe board 
-and tenth is class attribute which contains information if x player won.
+X, which moves first, wins 626 of the 958 possible end-of-game boards, about two in three, and four in five of those where it holds the centre square. O wins 316 and 16 are draws. The data lists every possible final board in noughts and crosses, square by square, with whether X won; it is a classic test for machine-learning methods that must learn an exact rule.
 
 This is a frozen snapshot and is no longer updated: the UCI source is a fixed benchmark dataset that does not change.
 
@@ -27,7 +25,7 @@ Interestingly, this raw database gives a stripped-down decision tree algorithm (
 * BR : bottom right square {"{x,o,b}"}
 * class : 
     * true: x won
-    * false: x lost
+    * false: x did not win (o won or the game was drawn)
     
 Values are:
 * x : x player
@@ -36,7 +34,7 @@ Values are:
 
 Data is located in directory `data`
 
-`data/hepatitis.csv`
+`data/tic-tac-toe.csv`
 
 ## Preparation
 
