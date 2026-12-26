@@ -45,7 +45,4 @@ Scripts are in directory `scripts`
 `scripts/main.py`
 
 ## License
-Licensed under the [Public Domain Dedication and Licence][pddl] (assuming
-either no rights or public domain licence in source data).
-
-[pddl]: http://opendatacommons.org/licenses/pddl/1.0/
+This data is licensed by the UCI Machine Learning Repository under the [Creative Commons Attribution 4.0 International licence (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Credit: Aha, D. (1991), Tic-Tac-Toe Endgame, https://archive.ics.uci.edu/dataset/101/tic+tac+toe+endgame.
