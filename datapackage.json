@@ -66,7 +66,7 @@
             "name": "tic-tac-toe"
         }
     ],
-    "name": "tic-tac-toe-endgame",
+    "name": "tic-tac-toe",
     "title": "Noughts and crosses (tic-tac-toe) endgames",
     "description": "X, which moves first, wins 626 of the 958 possible end-of-game boards, about two in three, and four in five of those where it holds the centre square. O wins 316 and 16 are draws. The data lists every possible final board in noughts and crosses, square by square, with whether X won; it is a classic test for machine-learning methods that must learn an exact rule.",
     "sources": [
