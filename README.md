@@ -6,7 +6,7 @@ This is a frozen snapshot and is no longer updated: the UCI source is a fixed be
 
 ## Data
 
-This dataset was found on [UCI - Tic-Tac-Toe Endgame Data set](https://archive.ics.uci.edu/ml/datasets/Tic-Tac-Toe+Endgame)
+This dataset was found on [UCI - Tic-Tac-Toe Endgame Data set](https://archive.ics.uci.edu/dataset/101/tic+tac+toe+endgame)
 
 This database encodes the complete set of possible board configurations at the end of tic-tac-toe games, where "x" is assumed to have played first. The target concept is "win for x" (i.e., true when "x" has one of 8 possible ways to create a "three-in-a-row"). 
 
